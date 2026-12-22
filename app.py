@@ -909,10 +909,14 @@ care using artificial intelligence and environmental compatibility.
 # LAUNCH
 # ============================================================
 
+import os
+
 if __name__ == "__main__":
-    print("\nLeafSense AI + PlantPal starting...\n")
+    print("\nLeafSense AI starting...\n")
 
     demo.launch(
-        share=True,
-        debug=True
+        server_name="0.0.0.0",
+        server_port=int(os.environ.get("PORT", 10000)),
+        share=False,
+        debug=False
     )
